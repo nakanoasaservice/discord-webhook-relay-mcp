@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.9)
+        version: 2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.27)
       '@modelcontextprotocol/server':
         specifier: 2.6.0
         version: 2.6.0
@@ -195,8 +195,8 @@ importers:
         specifier: 1.8.1
         version: 1.8.1(valibot@1.6.0(typescript@7.1.2))
       hono:
-        specifier: ^4.13.9
-        version: 4.13.9
+        specifier: ^4.13.27
+        version: 4.13.27
       valibot:
         specifier: 1.6.0
         version: 1.6.0(typescript@7.1.2)
@@ -1559,8 +1559,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.9:
-    resolution: {integrity: sha512-7dMkQmZoC4E6F7AtaQSPhlWAdnBti+j7rreMZl8QB4jFiEhP9TWbGWUMi8WYzBCgmgulxuvLQupKqo+Co6Omyg==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
   humanize-ms@1.2.1:
@@ -2249,10 +2249,10 @@ snapshots:
     dependencies:
       zod: 4.6.6
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.9)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.27)':
     dependencies:
       '@modelcontextprotocol/server': 2.6.0
-      hono: 4.13.9
+      hono: 4.13.27
 
   '@modelcontextprotocol/server@2.6.0':
     dependencies:
@@ -2874,7 +2874,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.9: {}
+  hono@4.13.27: {}
 
   humanize-ms@1.2.1:
     dependencies:
