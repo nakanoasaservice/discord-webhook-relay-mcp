@@ -23,12 +23,12 @@
 		"valibot": "1.6.0"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.13.0",
+		"@cloudflare/vitest-plugin": "^1.13.2",
 		"@types/node": "^26.6.12",
 		"typescript": "^7.1.2",
 		"vite-plus": "catalog:",
 		"vitest": "catalog:",
-		"wrangler": "^4.176.0"
+		"wrangler": "^4.177.0"
 	},
 	"devEngines": {
 		"runtime": {
