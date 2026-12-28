@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.27)
+        version: 2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.28)
       '@modelcontextprotocol/server':
         specifier: 2.6.0
         version: 2.6.0
@@ -195,8 +195,8 @@ importers:
         specifier: 1.8.1
         version: 1.8.1(valibot@1.6.0(typescript@7.1.2))
       hono:
-        specifier: ^4.13.27
-        version: 4.13.27
+        specifier: ^4.13.28
+        version: 4.13.28
       valibot:
         specifier: 1.6.0
         version: 1.6.0(typescript@7.1.2)
@@ -1465,8 +1465,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   js-tokens@4.0.0:
@@ -2107,10 +2107,10 @@ snapshots:
     dependencies:
       zod: 4.6.6
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.27)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.6.0)(hono@4.13.28)':
     dependencies:
       '@modelcontextprotocol/server': 2.6.0
-      hono: 4.13.27
+      hono: 4.13.28
 
   '@modelcontextprotocol/server@2.6.0':
     dependencies:
@@ -2620,7 +2620,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
   js-tokens@4.0.0: {}
 
